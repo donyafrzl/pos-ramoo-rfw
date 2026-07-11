@@ -1,0 +1,52 @@
+# Robot Framework Output
+output.xml
+log.html
+report.html
+selenium-screenshot-*.png
+screenshot_*.png
+*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Environment Variables
+.env
+.env.example
+
+# Virtual Environment
+venv/
+.venv/
+env/
+.env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# WebDriver
+chromedriver
+chromedriver.exe
+geckodriver
+geckodriver.exe
+msedgedriver
+msedgedriver.exe
+
+# Logs
+*.log
