@@ -18,12 +18,14 @@ Input Username
     Wait Until Element Is Visible    ${INPUT_USERNAME}    ${DEFAULT_TIMEOUT}
     Clear Element Text    ${INPUT_USERNAME}
     Input Text    ${INPUT_USERNAME}    ${username}
+    Textfield Should Contain    ${INPUT_USERNAME}    ${username}
 
 Input Password
     [Arguments]    ${password}
     Wait Until Element Is Visible    ${INPUT_PASSWORD}    ${DEFAULT_TIMEOUT}
     Clear Element Text    ${INPUT_PASSWORD}
     Input Text    ${INPUT_PASSWORD}    ${password}
+    Textfield Should Contain    ${INPUT_PASSWORD}    ${password}
 
 Fill Login Form
     [Arguments]    ${username}    ${password}
@@ -130,7 +132,7 @@ Verify Toast Notification Is Displayed
 Verify URL Changed After Login
     ${current_url}=    Get Location
     Should Not Be Equal    ${current_url}    ${BASE_URL}
-    Should Not Be Equal    ${current_url}    ${BASE_URL}/
+    Wait Until Element Is Visible    ${DASHBOARD_HEADING}     ${DEFAULT_TIMEOUT}
 
 Verify Register Link Redirects Correctly
     ${href}=    Get Element Attribute    ${LINK_REGISTER}    href

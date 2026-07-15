@@ -37,6 +37,9 @@ ${EXPECTED_PASSWORD_LABEL}      Password
 ${EXPECTED_USERNAME_PLACEHOLDER}    Enter your username or email
 ${EXPECTED_PASSWORD_PLACEHOLDER}    Enter your password
 
+# Dashboard Page - Locators
+${DASHBOARD_HEADING}            xpath=//h1[contains(text(),'Dashboard')]
+
 # Timeout
 
 ${DEFAULT_TIMEOUT}              10s
